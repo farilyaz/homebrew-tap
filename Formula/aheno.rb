@@ -7,11 +7,11 @@ class Aheno < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/farilyaz/ahenobarbus/releases/download/v0.2.1/aheno-arm64.tar.gz"
-      sha256 "b8ce9a9926a6f1eae276cde9854e05699c881527e46d1acd106e3b9d5a885d3f"
+      url "https://github.com/farilyaz/ahenobarbus/releases/download/v0.2.2/aheno-arm64.tar.gz"
+      sha256 "8f09a331d7eb0d35d077e0ac0ad3e8da7472a0973fa08f95ae1d28bdb04f2587"
     else
-      url "https://github.com/farilyaz/ahenobarbus/releases/download/v0.2.1/aheno-x86_64.tar.gz"
-      sha256 "415f748f14997166628b6ff3c4873dd2f015bb86401355e31c949c939505f2cf"
+      url "https://github.com/farilyaz/ahenobarbus/releases/download/v0.2.2/aheno-x86_64.tar.gz"
+      sha256 "f1a8449dc9f594b281aca67a656ac12c3799532192110d7de9c96b1bd40552e8"
     end
   end
 
