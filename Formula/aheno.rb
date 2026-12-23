@@ -1,7 +1,6 @@
 class Aheno < Formula
   desc "Load balancer for AI agents that keeps your Mac responsive"
   homepage "https://github.com/farilyaz/ahenobarbus"
-  version "0.2.0"
   license "MIT"
 
   depends_on :macos
