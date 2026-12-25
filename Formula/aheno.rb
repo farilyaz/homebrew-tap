@@ -7,16 +7,17 @@ class Aheno < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/farilyaz/ahenobarbus/releases/download/v0.4.0/aheno-arm64.tar.xz"
-      sha256 "56e5056adb0b9d1573ae5c8cc46453809dbe38c3e494a9150c27dde3a3b7a9fb"
+      url "https://github.com/farilyaz/ahenobarbus/releases/download/v0.4.1/aheno-arm64.tar.xz"
+      sha256 "88c21f9f08cf24ac977d872ee4435a52766a84ce2057e449c1f96844bf8c147a"
     else
-      url "https://github.com/farilyaz/ahenobarbus/releases/download/v0.4.0/aheno-x86_64.tar.xz"
-      sha256 "fc92609809e1a6c3e9aa10eaadbb377f65b49b9e37fdf0647869458cfdc85851"
+      url "https://github.com/farilyaz/ahenobarbus/releases/download/v0.4.1/aheno-x86_64.tar.xz"
+      sha256 "3694c5b81deda9c4b81cd10bf16af046691fa56fc05016c4841671dff39f4001"
     end
   end
 
   def install
     bin.install "aheno"
+    generate_completions_from_executable(bin/"aheno", "completions")
   end
 
   def caveats
