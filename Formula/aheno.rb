@@ -7,11 +7,11 @@ class Aheno < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/farilyaz/ahenobarbus/releases/download/v0.3.0/aheno-arm64.tar.gz"
-      sha256 "1a19715e842e23727b4450b2ff358a18bef5bcc8479bea7f98b277c71ced440c"
+      url "https://github.com/farilyaz/ahenobarbus/releases/download/v0.3.1/aheno-arm64.tar.xz"
+      sha256 "687710f5afc489a5d17f651b19ab02fbf7de900e69fb55ba559ff3cb6f71e37c"
     else
-      url "https://github.com/farilyaz/ahenobarbus/releases/download/v0.3.0/aheno-x86_64.tar.gz"
-      sha256 "2aec9943cb4b60608ae5e922b092be1cd94662299481478d6159a3b127103d6b"
+      url "https://github.com/farilyaz/ahenobarbus/releases/download/v0.3.1/aheno-x86_64.tar.xz"
+      sha256 "875647ce6acae56d99af0ca8a842724665c75754147a09a42aec9ea8cab785f7"
     end
   end
 
@@ -21,9 +21,7 @@ class Aheno < Formula
 
   def caveats
     <<~EOS
-      Turn protection on, now and after every login:
-        aheno install
-      Let your agents take turns too:
+      Turn it on. It asks one question:
         aheno setup
       Before you uninstall, turn it off:
         aheno uninstall
